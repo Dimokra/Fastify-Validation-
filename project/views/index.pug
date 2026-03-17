@@ -1,0 +1,28 @@
+doctype html
+html(lang="ru")
+  head
+    meta(charset="UTF-8")
+    title Регистрация авто
+  body
+    h1 Регистрация автомобиля
+
+    form#carForm
+      p
+        label Марка: 
+          input#make(type="text" required)
+      p
+        label Модель: 
+          input#model(type="text" required)
+      p
+        label Год: 
+          input#year(type="number" min="1886" required)
+      p
+        label Владелец: 
+          input#ownerInput(type="text")
+        button#addOwner(type="button") Добавить
+      ul#ownersList
+      button(type="submit") Отправить
+
+    div#result
+
+    script(src="/script.js")
